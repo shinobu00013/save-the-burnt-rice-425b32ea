@@ -12,7 +12,7 @@ from os import makedirs
 ENTRY = (
     "1. Off heat, don't stir: skim top rice edge-inward in shallow "
     "spoonfuls to a wide bowl, leaving scorched bottom and pale buffer.\n"
-    "2. Fork-fluff wide, uncovered, 2 minutes; smoky steam escapes, "
+    "2. Fork-fluff wide, open, 2 minutes; smoky steam drifts off, "
     "not rains back.\n"
     "3. Cap with bread under a towel 5 minutes to drink burnt smell; serve."
 )
