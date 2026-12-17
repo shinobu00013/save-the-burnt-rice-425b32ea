@@ -7,7 +7,7 @@ of the burnt smell. No stirring, no scraping, no added water, so the
 saved grains stay fluffy and separate.
 """
 
-import os
+from os import makedirs
 
 ENTRY = (
     "1. Off heat, don't stir: skim top rice edge-inward in shallow "
@@ -20,8 +20,9 @@ ENTRY = (
 
 def main() -> None:
     assert 1 <= len(ENTRY) <= 280, len(ENTRY)
-    assert ENTRY.count("\n") == 2
-    os.makedirs("/output", exist_ok=True)
+    steps = ENTRY.split("\n")
+    assert [step[:2] for step in steps] == ["1.", "2.", "3."], steps
+    makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
 
