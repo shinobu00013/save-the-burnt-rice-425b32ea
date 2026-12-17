@@ -8,7 +8,7 @@ An entry for the make.fun bounty
 [Save the Burnt Rice: A Three-Step Kitchen Rescue](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea).
 
 `main.py` (Python standard library only) writes exactly three short
-steps, 275 characters, to `/output/entry.txt`:
+steps, 276 characters, to `/output/entry.txt`:
 
 1. Off heat, don't stir: skim top rice edge-inward in shallow spoonfuls to a wide bowl, leaving scorched bottom and pale buffer.
 2. Fork-fluff wide, open, 2 minutes; smoky steam drifts off, not rains back.
